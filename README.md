@@ -25,8 +25,6 @@ A modern web application built with React, TypeScript, and Vite, featuring a bac
 
 2. Install dependencies:
    ```bash
-   npm install
-   # or
    bun install
    ```
 
@@ -41,12 +39,12 @@ A modern web application built with React, TypeScript, and Vite, featuring a bac
 
 1. Start the development server:
    ```bash
-   npm run dev
+   bun run dev
    ```
 
 2. Start the backend server:
    ```bash
-   npm run server
+   bun run server
    ```
 
 ## Scripts
